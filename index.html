@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Relationship Management (CRM)</title>
+
+    <style>
+        body{
+            text-align:center;
+            background-color:lightgoldenrodyellow;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        #form-container{
+            width:400px;
+            margin:auto;
+            padding:20px;
+            border:1px solid black;
+            background:white;
+        }
+
+        .form-group{
+            margin:10px;
+        }
+
+        #table-container{
+            width:80%;
+            margin:20px auto;
+        }
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        th,td{
+            border:1px solid black;
+            padding:8px;
+        }
+
+        thead{
+            background-color:lightgoldenrodyellow;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>Customer Relationship Management (CRM)</h1>
+
+<div id="form-container">
+
+    <form action="/login-server" method="POST">
+
+        <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" name="user_name" id="username" placeholder="Ismingizni yozing">
+        </div>
+
+        <div class="form-group">
+            <label for="number">Number:</label>
+            <input type="number" id="number" name="number" placeholder="Raqamingizni kiriting">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="user_mail" placeholder="Emailingizni kiriting">
+        </div>
+
+        <div class="form-group">
+            <label for="tugulgan_kun">Tug'ilgan sana:</label>
+            <input type="date" id="tugulgan_kun" name="birth_date">
+        </div>
+
+        <div class="form-group">
+            <p>Jinsingizni tanlang:</p>
+
+            <input type="radio" id="erkak" name="gender" value="male">
+            <label for="erkak">Erkak</label>
+
+            <input type="radio" id="ayol" name="gender" value="female">
+            <label for="ayol">Ayol</label>
+        </div>
+
+        <button type="submit">Ro'yxatdan o'tish</button>
+
+    </form>
+
+</div>
+
+
+<h2>So'rovnoma uchun namuna</h2>
+
+<div id="table-container">
+
+    <table>
+
+        <thead>
+        <tr bgcolor="blue ">
+            <th>#</th>
+            <th>Ismingiz</th>
+            <th>Raqamingiz</th>
+            <th>Emailingiz</th>
+            <th>Amallar</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ruxshona</td>
+            <td>+998946226265</td>
+            <td>ruxshona@gmail.com</td>
+            <td>O'chirish <br> Tahrirlash</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Asilbek</td>
+            <td>+998901234567</td>
+            <td>aslbek@gmail.com</td>
+            <td>O'chirish <br> Tahrirlash</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Sug'diyona</td>
+            <td>+998933456789</td>
+            <td>sziyodullayevas@gmail.com</td>
+            <td>O'chirish <br> Tahrirlash</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Mexrigiyo</td>
+            <td>+998977654321</td>
+            <td>mexrigiyo@gmail.com</td>
+            <td>O'chirish <br> Tahrirlash</td>
+        </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+</html>
